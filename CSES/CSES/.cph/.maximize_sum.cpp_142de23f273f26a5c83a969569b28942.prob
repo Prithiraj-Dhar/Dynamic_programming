@@ -1,0 +1,1 @@
+{"name":"Local: maximize_sum","url":"c:\\Users\\User\\Desktop\\hello_world\\.vscode\\DP\\maximize_sum.cpp","tests":[{"id":1767161738231,"input":"6\n1 4 2 -10 10 5","output":"14"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Desktop\\hello_world\\.vscode\\DP\\maximize_sum.cpp","group":"local","local":true}
